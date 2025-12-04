@@ -1,0 +1,68 @@
+[
+  {
+    "name": "MacBook Pro M3",
+    "description": "Latest Apple laptop with M3 chip and 16GB unified memory",
+    "category": "technology",
+    "status": "active"
+  },
+  {
+    "name": "Clean Code by Robert Martin",
+    "description": "A Handbook of Agile Software Craftsmanship - Essential reading for developers",
+    "category": "books",
+    "status": "active"
+  },
+  {
+    "name": "The Pragmatic Programmer",
+    "description": "Your Journey To Mastery by Andrew Hunt and David Thomas",
+    "category": "books",
+    "status": "active"
+  },
+  {
+    "name": "Sony 4K Projector VPL-VW295ES",
+    "description": "Professional grade 4K HDR home cinema projector with laser light source",
+    "category": "equipment",
+    "status": "pending"
+  },
+  {
+    "name": "Conference Room Alpha",
+    "description": "Large conference room for 20 people - Currently under renovation",
+    "category": "facilities",
+    "status": "inactive"
+  },
+  {
+    "name": "Meeting Room Beta",
+    "description": "Small meeting room for 6 people with video conferencing",
+    "category": "facilities",
+    "status": "active"
+  },
+  {
+    "name": "Toyota Camry 2024 Executive",
+    "description": "Company vehicle for business trips and client meetings",
+    "category": "vehicles",
+    "status": "active"
+  },
+  {
+    "name": "Honda CR-V 2024",
+    "description": "SUV for team outings and field work",
+    "category": "vehicles",
+    "status": "inactive"
+  },
+  {
+    "name": "Ergonomic Office Chair Herman Miller",
+    "description": "Adjustable ergonomic chair with lumbar support and armrests",
+    "category": "furniture",
+    "status": "active"
+  },
+  {
+    "name": "Standing Desk Electric",
+    "description": "Height-adjustable standing desk with memory presets",
+    "category": "furniture",
+    "status": "active"
+  },
+  {
+    "name": "JetBrains IntelliJ IDEA Ultimate",
+    "description": "Annual license for Java development IDE with Spring support",
+    "category": "software",
+    "status": "active"
+  }
+]
